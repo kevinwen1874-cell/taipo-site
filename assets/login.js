@@ -15,7 +15,10 @@
       '<button type="button" class="lgx" id="lgClose" aria-label="關閉">' +
         '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
       '</button>' +
-      '<div class="lgt">MEMBER</div>' +
+      '<div class="lghead">' +
+        '<img class="lglogo" src="assets/logo_official.png" alt="大埔振興丸">' +
+        '<span class="lgt">MEMBER</span>' +
+      '</div>' +
       '<h2 id="lgTitle">會員登入</h2>' +
       '<p class="lgp">登入後可查看積分、訂單與會員價。</p>' +
       '<form class="lgf" id="lgForm" novalidate>' +
