@@ -789,7 +789,6 @@ a.pcard{display:flex;color:inherit}
 .csum .tot{padding-top:13px;border-top:1px solid var(--line);font-size:var(--fs-md);color:var(--ink);align-items:baseline}
 .csum .tot b{font-size:var(--fs-xl);color:var(--red)}
 .csum .btn{margin-top:8px;height:52px;justify-content:center;border:0;font:inherit;font-size:var(--fs-sm);letter-spacing:.04em;cursor:pointer}
-.cnote{margin-top:20px;font-size:var(--fs-xs);color:var(--muted);line-height:1.85}
 .cempty{text-align:center;padding:96px 0 40px}
 .cempty svg{width:54px;height:54px;stroke:#CFC5B4;stroke-width:1.3;fill:none;margin-bottom:22px}
 .cempty h2{font-size:var(--fs-lg);font-weight:600}
