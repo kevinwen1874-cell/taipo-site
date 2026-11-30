@@ -185,7 +185,7 @@ section.blk{padding:104px 0}
 .card-all .bot{font-size:var(--fs-sm);color:#B9AE9C;display:flex;justify-content:space-between;align-items:center}
 
 /* 類目入口卡（首頁 8 類） */
-.card.cat .ph img{width:86%}
+.card.cat .ph img{width:100%;height:100%;object-fit:cover}
 .card.cat .foot{justify-content:flex-end}
 .go{width:40px;height:40px;border-radius:50%;border:1px solid #CFC5B4;display:grid;place-items:center;font-size:var(--fs-sm);line-height:1;transition:.22s}
 .card:hover .go{background:var(--ink);color:#FBF8F2;border-color:var(--ink)}
@@ -857,7 +857,7 @@ body.lgopen{overflow:hidden}
 }
 
 /* ---------- 招牌橙標 ---------- */
-.sign-tag{display:inline-block;padding:3px 9px;border-radius:100px;background:var(--orange);color:#fff;font-size:var(--fs-xs);font-style:normal;letter-spacing:.06em;line-height:1.45;vertical-align:1px}
+.sign-tag{display:inline-block;padding:3px 9px;border-radius:100px;background:var(--orange);color:#fff;font-size:var(--fs-xs);font-weight:700;font-style:normal;letter-spacing:.08em;line-height:1.45;vertical-align:1px}
 .catbar a .sign-tag{margin-left:7px;padding:2px 8px;letter-spacing:.04em}
 .pgroup .gh .sign-tag{align-self:center}
-.card .tag.sign-tag{background:var(--orange);letter-spacing:.1em}
+.card .tag.sign-tag{left:12px;top:12px;padding:8px 15px;border-radius:100px;background:var(--orange);color:#fff;font-size:var(--fs-sm);font-weight:700;letter-spacing:.16em;box-shadow:3px 3px 0 var(--ink)}
